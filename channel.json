@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "0.3.27-pilot.83",
+  "version": "0.3.28-pilot.99",
   "project": "x1pro_firmware",
   "chip": "esp32s3",
   "hardware": "board_v4",
   "profile": "ota-ble-control",
-  "size_bytes": 1380352,
-  "sha256": "be97f8422855c1a593b11aba3383ea9666c6e9413e62c92170de88510082fca0",
-  "url": "https://github.com/mkx659000-create/x1pro-firmware/releases/download/v0.3.27-pilot.83/x1pro_firmware.bin",
-  "notes": "pilot.83: fixes the built-in manual OTA page blocking its own authorized upload; avoids overlapping OTA status requests; adds device-side Bluetooth connection diagnostics. Recommended extension 1.9.50. Existing signed A/B OTA layout and signing key retained. A test device reported pilot.83 and paired successfully. Native follow-up OTA, failure-path device diagnostics and full endurance acceptance remain pending. Older embedded pages may still need the existing page-repair procedure for the first upgrade. Pilot prerelease; no automatic device update."
+  "size_bytes": 1445888,
+  "sha256": "56246a2dea40845e129146a0c9ca498f2d0189e2e6ea64442d130f73acbcc5c1",
+  "url": "https://github.com/mkx659000-create/x1pro-firmware/releases/download/v0.3.28-pilot.99/x1pro_firmware.bin",
+  "notes": "Connect over Wi-Fi in the X1PRO extension (1.9.564 recommended) or directly at app.tcgverifier.com. Bluetooth remains available. Use a trusted private network. The temporary setup hotspot is open and allows connection resets. Pilot for provisioned Board V4 devices with signed A/B OTA only. Stop the machine and keep power connected during the update. Check card matches manually and confirm the machine has stopped before clearing cards. See the release notes for test limits."
 }
