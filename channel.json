@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "0.3.28-pilot.99",
+  "version": "0.3.34-pilot.105",
   "project": "x1pro_firmware",
   "chip": "esp32s3",
   "hardware": "board_v4",
   "profile": "ota-ble-control",
   "size_bytes": 1445888,
-  "sha256": "56246a2dea40845e129146a0c9ca498f2d0189e2e6ea64442d130f73acbcc5c1",
-  "url": "https://github.com/mkx659000-create/x1pro-firmware/releases/download/v0.3.28-pilot.99/x1pro_firmware.bin",
-  "notes": "Connect over Wi-Fi in the X1PRO extension (1.9.564 recommended) or directly at app.tcgverifier.com. Bluetooth remains available. Use a trusted private network. The temporary setup hotspot is open and allows connection resets. Pilot for provisioned Board V4 devices with signed A/B OTA only. Stop the machine and keep power connected during the update. Check card matches manually and confirm the machine has stopped before clearing cards. See the release notes for test limits."
+  "sha256": "4cea6dc0ca5e90e29630a059675bb0ae73a1d7a45ecec08bd866c06351857af1",
+  "url": "https://github.com/mkx659000-create/x1pro-firmware/releases/download/v0.3.34-pilot.105/x1pro_firmware.bin",
+  "notes": "Open Device settings without pressing BOOT. With the sorter stopped and the sensor clear, cover the card-path sensor for 5 seconds. Join the X1PRO hotspot and open http://192.168.4.1/. Includes Wi-Fi setup improvements, authorized scanner websites and future Wi-Fi updates from the TCGVerifier scanner. Use a trusted network. The hotspot is open. For provisioned Board V4 devices with signed dual-slot OTA. Stop the sorter, clear the card path and keep power connected during installation."
 }
